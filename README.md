@@ -1,3 +1,23 @@
+<div align="center">
+
+**PROPERTY EXPERIENCE · AGENCY OPERATIONS · STAGED DISCLOSURE**
+
+# PrestigeEdge
+
+### A property journey connected to the work behind it.
+
+[Explore the live experience](https://prestige-edge.digitalprodigy.dev) · [Architecture](docs/architecture.md) · [Deal Room](docs/deal-room.md) · [Verification](docs/publication.md)
+
+</div>
+
+| **DISCOVER** | **ADVISE** | **DISCLOSE** |
+| :--- | :--- | :--- |
+| Property discovery and buyer workspaces. | Agent tools and AI-assisted workflows. | A demonstration of staged access and signing. |
+
+The Deal Room uses demonstration signing and process-local state. See the [implementation boundaries](docs/deal-room.md) before considering it for a live transaction.
+
+---
+
 # PrestigeEdge
 
 ### Luxury property experiences. AI-assisted agency operations. Confidential transaction workflows.
